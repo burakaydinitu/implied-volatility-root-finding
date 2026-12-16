@@ -55,8 +55,10 @@ For each scenario, the script outputs a summary table (estimated `σ`, iteration
 
 ### Convergence Plots
 
-![ATM Convergence Plot](atm_convergence.png)
-![Deep OTM Convergence Plot](deep_otm_convergence.png)
+![ATM Convergence Plot](<img width="838" height="548" alt="image" src="https://github.com/user-attachments/assets/85f4abdb-5774-4309-9a93-9700cee8c33e" />
+)
+![Deep OTM Convergence Plot](<img width="837" height="532" alt="image" src="https://github.com/user-attachments/assets/555cd86f-cf55-4085-921a-63793f4a137d" />
+)
 
 ### Observations
 
